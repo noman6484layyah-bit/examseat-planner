@@ -1,0 +1,29 @@
+### INVALID INPUT DEMO
+Choice:   Please enter a whole number from 0 to 7.
+Choice:   Please enter a whole number from 0 to 7.
+Choice: Load data first (menu 1).
+Choice: No plan yet: generate one (menu 2) or load one (menu 6).
+Choice: No plan yet: generate one (menu 2) or load one (menu 6).
+Choice: Data folder [data/sample]: Exam slot YYYY-MM-DD HH:MM-HH:MM [2026-12-10 09:00-12:00]:   ERROR: students.csv: cannot open file 'nofolder/students.csv'
+  ERROR: rooms.csv: cannot open file 'nofolder/rooms.csv'
+  ERROR: invigilators.csv: cannot open file 'nofolder/invigilators.csv'
+Loaded 0 students, 0 rooms, 0 invigilators. Rejected rows: 0
+Data not loaded: fix the errors above and try again.
+Choice:   Please enter a whole number from 0 to 7.
+Choice:   Please enter a whole number from 0 to 7.
+Choice: Data folder [data/sample]: Exam slot YYYY-MM-DD HH:MM-HH:MM [2026-12-10 09:00-12:00]: Loaded 1 students, 1 rooms, 1 invigilators. Rejected rows: 3
+  rejected: students.csv line 2: missing course   [row: S1,Ali Khan,]
+  rejected: students.csv line 3: missing name   [row: S2,,CS]
+  rejected: students.csv line 4: missing roll_no   [row: ,Sana Malik,MA]
+  (saved to output/rejected_rows.txt)
+Choice: Column planner: seated 1 of 1 students in 1 room(s).
+  spacer columns: 0, empty seats left at the end of group columns: 4
+  Rule check: PASSED
+  Saved as plans/plan_v2.txt
+Choice: Data folder [data/sample]: Exam slot YYYY-MM-DD HH:MM-HH:MM [2026-12-10 09:00-12:00]:   ERROR: students.csv: file 'test_data/edge/01_empty_students_file/students.csv' is empty (no header line)
+Loaded 0 students, 1 rooms, 1 invigilators. Rejected rows: 0
+Data not loaded: fix the errors above and try again.
+Choice: Saved versions: 1 to 2
+Version to load [2]:   Please enter a whole number from 1 to 2.
+Version to load [2]: 
+Choice: Goodbye.

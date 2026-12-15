@@ -1,0 +1,6 @@
+room,rows,cols,type,broken_seats
+R-101,8,6,LectureHall,
+R-102,8,6,LectureHall,
+R-201,6,5,LectureHall,1:1;6:5
+R-202,10,6,LectureHall,
+LAB-1,5,4,ComputerLab,

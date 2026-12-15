@@ -1,0 +1,1 @@
+4 CS + 2 MA, one 2x3 room: CS fills columns 1 and 3, MA fills column 2. All 6 seated, rule check passes.

@@ -1,0 +1,4 @@
+ExamSeat load report
+Loaded: 188 students, 5 rooms, 10 invigilators
+Fatal errors: 0
+Rejected rows: 0

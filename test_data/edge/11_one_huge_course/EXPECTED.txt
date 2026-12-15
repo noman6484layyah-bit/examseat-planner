@@ -1,0 +1,1 @@
+20 CS students, 3 rooms of 2x3. Column rule: one group cannot sit in neighbouring columns, so each room holds 2 (col 1) + 0 (spacer) + 2 (col 3) = 4. 12 seated, 8 reported as NOT SEATED, no hang.

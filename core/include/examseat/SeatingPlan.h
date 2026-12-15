@@ -9,7 +9,7 @@ namespace examseat {
 struct SeatAssignment {
     std::string studentId;
     std::string roomName;
-    int row;   // 0-based inside the program. Files and reports show 1-based.
+    int row;   // 0-based everywhere in code AND in plan files; screens and charts show row/column + 1.
     int col;
 };
 

@@ -31,6 +31,14 @@ bool Room::isFree(int r, int c) const {
     return s.available && s.occupant == nullptr;
 }
 
+bool Room::isAvailable(int r, int c) const {
+    return inBounds(r, c) && seats_[index(r, c)].available;
+}
+
+void Room::clearAllSeats() {
+    for (Seat& s : seats_) s.occupant = nullptr;
+}
+
 bool Room::markBroken(int r, int c) {
     if (!inBounds(r, c)) return false;
     Seat& s = seats_[index(r, c)];

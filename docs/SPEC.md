@@ -66,22 +66,26 @@ Rejected rows are written to `rejected_rows.txt`, one per line: file name, line 
 For duplicates, the **first** row wins and later ones are rejected.
 The program must never crash, hang, or print a plan that breaks a rule, whatever the input.
 
-## 5. Seating rules
+## 5. Seating rules (SEECS column rule)
 
-1. A student sits in exactly one seat. A seat holds at most one student.
-2. No two students of the **same course** sit in seats directly left, right, in front or behind each other. Diagonal is allowed.
-3. Broken seats are never used.
-4. Before placing anyone, a **feasibility check** runs. In a rows x cols room one course can fill at most `ceil(rows * cols / 2)` seats (chessboard bound). If a course is too big for the rooms, or there are more students than seats, the program stops with an explanation such as `Room B is 12 seats short`. It does not search forever.
-5. Placement is greedy with a **capped** number of backtracking retries. If the cap is reached the program reports failure instead of running on.
-6. The same input and the same strategy always give the same plan (no unseeded randomness).
+Observed in SEECS exam halls. **Items marked (ASSUMPTION) are still to be confirmed with the exam branch.**
 
-## 6. Invigilator rules
+1. A student sits in exactly one seat. A seat holds at most one student. Broken seats are never used.
+2. Students are put into **groups** by the `course` field, for example `CS-14`, `EE-14`. (ASSUMPTION: a group means program + batch.)
+3. **One column holds one group.** Students of a group sit one behind another down the column, in roll-number order. This is normal and is not a violation.
+4. **Neighbouring columns hold different groups.** If only one group is left, an empty *spacer column* is left between its columns.
+5. Bigger rooms are filled first, so fewer rooms are used. (ASSUMPTION: the exam branch does not require a specific room order.)
+6. A group's last column may be only partly filled. Those empty seats are counted and reported (like internal fragmentation in paging).
+7. If students do not fit, they are listed as **NOT SEATED** and the program carries on. It never loops forever.
+8. The same input always gives the same plan (no random numbers).
+9. The `ConflictChecker` verifies rules 3 and 4 independently of the planner.
 
-1. Every room that has students gets exactly one invigilator.
-2. An invigilator supervises at most one room per slot.
-3. The invigilator must be available for the exam slot (section 3).
-4. Among the available people, pick the one with the **fewest duties so far**. Ties go to the smaller id.
-5. If no one is available for a room, the room is reported as unstaffed. The plan is still produced.
+## 6. Invigilator rules (planned, next checkpoint)
+
+1. Every room that has students gets 1 or 2 invigilators. (ASSUMPTION: what decides 1 or 2, for example room size, is still to be confirmed.)
+2. An invigilator supervises at most one room per slot and must be available for the whole slot (section 3).
+3. Among the available people, pick the one with the fewest duties so far. Ties go to the smaller id.
+4. If no one is available for a room, the room is reported as unstaffed. The plan is still produced.
 
 ## 7. Outputs
 

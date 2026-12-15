@@ -1,0 +1,5 @@
+room,rows,cols,type
+A,0,5,LectureHall
+B,-2,4,LectureHall
+C,x,y,Lab
+D,1,1,ComputerLab

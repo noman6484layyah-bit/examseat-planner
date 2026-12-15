@@ -1,0 +1,23 @@
+Constructing a list of tests
+Done constructing a list of tests
+Added 0 tests to meet fixture requirements
+1: Test command: /home/claude/ExamSeat/build/tests/test_core
+1: Working Directory: /home/claude/ExamSeat/build/tests
+1: core: all tests passed
+1/4 Test #1: core .............................   Passed    0.00 sec
+2: Test command: /home/claude/ExamSeat/build/tests/test_contracts
+2: Working Directory: /home/claude/ExamSeat/build/tests
+2: contracts: all tests passed
+2/4 Test #2: contracts ........................   Passed    0.00 sec
+3: Test command: /home/claude/ExamSeat/build/tests/test_reader
+3: test_reader: all tests passed
+3/4 Test #3: reader ...........................   Passed    0.00 sec
+4: Test command: /home/claude/ExamSeat/build/tests/test_planner
+4: test_planner: all tests passed
+4/4 Test #4: planner ..........................   Passed    0.01 sec
+100% tests passed, 0 tests failed out of 4
+Sanitizer run (AddressSanitizer + UBSan), exit codes 0 = clean:
+test_core exit=0
+test_contracts exit=0
+test_reader exit=0
+test_planner exit=0

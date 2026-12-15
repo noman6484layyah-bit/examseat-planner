@@ -11,5 +11,10 @@ add_library(examseat_core STATIC
   src/SeatingPlan.cpp
   src/SeatingStrategy.cpp
   src/PlanRepository.cpp
+  src/CsvReader.cpp
+  src/DataLoader.cpp
+  src/ConflictChecker.cpp
+  src/SeatingPlanner.cpp
+  src/FilePlanRepository.cpp
 )
 target_include_directories(examseat_core PUBLIC include)

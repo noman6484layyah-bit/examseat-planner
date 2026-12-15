@@ -1,0 +1,21 @@
+ExamSeat - how to build and run (no CMake needed)
+==================================================
+Needs only g++ with C++17 (for example MSYS2 / MinGW g++).
+Run all commands from THIS folder (the one that contains core/, console_app/, tests/).
+
+Windows: double-click compile.bat, or in a terminal run:
+
+  g++ -std=c++17 -Wall -Wextra -Icore/include core/src/*.cpp console_app/main.cpp -o examseat.exe
+
+If PowerShell does not expand *.cpp, use compile.bat (it lists every file).
+
+Run the program:        .\examseat.exe
+Run the tests:          .\test_reader.exe   .\test_planner.exe   (compile.bat builds them too)
+
+Linux / macOS:
+  g++ -std=c++17 -Icore/include core/src/*.cpp console_app/main.cpp -o examseat && ./examseat
+
+Menu order for a first run:  1 (load data, press Enter twice for the defaults)
+                             2 (generate and save the plan)   3 (view a room)   4 (find a student)
+                             then exit with 0, run again and use 6 to load the saved plan.
+Saved plans go to plans/, other files to output/.
