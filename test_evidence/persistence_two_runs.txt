@@ -1,0 +1,33 @@
+### RUN 1: load data, generate plan, save it (plan_v1.txt), look up a student, export charts
+Choice: Data folder [data/sample]: Exam slot YYYY-MM-DD HH:MM-HH:MM [2026-12-10 09:00-12:00]: Loaded 188 students, 5 rooms, 10 invigilators. Rejected rows: 0
+Choice: Column planner: seated 188 of 188 students in 5 room(s).
+  spacer columns: 0, empty seats left at the end of group columns: 6
+  Rule check: PASSED
+  Saved as plans/plan_v1.txt
+Choice: Roll number:   CS14-005 (Danish Nawaz, CS-14): room R-202, row 5, column 1, slot 2026-12-10 09:00-12:00
+Choice: Rule check: PASSED, every column has one group and neighbouring columns differ.
+Choice: Charts for 5 rooms written to output/seating_charts.txt
+Choice: Goodbye.
+
+### FILES CREATED:
+output:
+rejected_rows.txt
+seating_charts.txt
+
+plans:
+plan_v1.txt
+
+### RUN 2 (a new program run): load the saved plan from file and look the same student up
+Choice: Saved versions: 1 to 1
+Version to load [1]: Loaded version 1: 188 seats, slot 2026-12-10 09:00-12:00, rooms: 5
+Choice: Roll number:   CS14-005: room R-202, row 5, column 1, slot 2026-12-10 09:00-12:00
+Choice: Rooms with students: R-202 R-101 R-102 R-201 LAB-1
+Room name: Room R-201  (6 rows x 5 columns, 27 students)  slot 2026-12-10 09:00-12:00
+  col: 1        2        3        4        5       
+   1:  .        CS14-055 SE14-030 AI14-035 CS14-061
+   2:  SE14-025 CS14-056 SE14-031 AI14-036 CS14-062
+   3:  SE14-026 CS14-057 SE14-032 AI14-037 CS14-063
+   4:  SE14-027 CS14-058 SE14-033 AI14-038 CS14-064
+   5:  SE14-028 CS14-059 SE14-034 AI14-039 .       
+   6:  SE14-029 CS14-060 SE14-035 AI14-040 .       
+Choice: Goodbye.

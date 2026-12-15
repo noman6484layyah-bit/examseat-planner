@@ -1,10 +1,10 @@
 # ExamSeat: Exam Seating and Invigilation Planner
 
 A C++ program that builds exam seating plans and assigns invigilators automatically.
-Rule example: no two students of the same course sit next to each other.
+Rule (SEECS column rule): each column holds one group, and neighbouring columns hold different groups.
 If no valid plan exists, it explains why instead of crashing.
 
-> Status: **Phase 0 (setup) done.** Shared classes, the specification and tests exist. Next: CSV reader and placement engine.
+> Status: **25% checkpoint (Assignment 3).** Working: data loading and validation, column-rule seating, rule checker, plan files saved and reloaded. Next: invigilator assignment, admin login, OS-style room allocation.
 
 ## Build and run
 
@@ -38,7 +38,11 @@ Each of the 16 folders in `data/generated/edge/` has an `EXPECTED.txt` saying wh
 | `tests/` | Automated tests (`ctest`). |
 | `tools/` | Test-data generator. |
 | `docs/` | `SPEC.md`: file formats and rules. Read it before writing code. |
-| `data/sample/` | Small sample files committed to the repo. |
+| `data/sample/` | Synthetic sample dataset (188 students, 5 rooms, 10 invigilators). No real student data. |
+| `test_data/edge/` | 16 edge-case folders, each with an `EXPECTED.txt`. |
+| `plans/` | Saved seating plans (`plan_v1.txt`, ...), written and read back by the program. |
+| `output/` | `rejected_rows.txt` and `seating_charts.txt` written by the program. |
+| `test_evidence/` | Saved output of the tests and of the two-run persistence demo. |
 
 ## Team workflow
 

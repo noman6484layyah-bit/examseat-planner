@@ -1,0 +1,1 @@
+Both students load. No stray \r in the course name.

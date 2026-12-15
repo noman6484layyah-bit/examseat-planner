@@ -30,6 +30,8 @@ public:
     bool inBounds(int r, int c) const;
     int capacity() const;                 // number of available (not broken) seats
     bool isFree(int r, int c) const;      // in bounds, available and empty
+    bool isAvailable(int r, int c) const; // in bounds and not broken (may be occupied)
+    void clearAllSeats();                 // removes every student, keeps broken seats broken
 
     bool markBroken(int r, int c);        // false if out of bounds or already occupied
     bool place(const Student& s, int r, int c);   // false if the seat is not free

@@ -1,0 +1,1 @@
+I001 and I003 rejected with the TimeSlot error text as the reason. I002 loads.

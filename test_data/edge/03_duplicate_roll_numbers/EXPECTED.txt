@@ -1,0 +1,1 @@
+Second S1 row goes to rejected_rows with reason 'duplicate roll number'.
